@@ -1,0 +1,1786 @@
+{
+  "dataset": "12-Season Personal Color Analysis Reference Palettes",
+  "version": "1.0.0",
+  "updated": "2026-12-14",
+  "source": "https://coloranalysistest.org/",
+  "tools": {
+    "free_color_analysis_test": "https://coloranalysistest.org/",
+    "chatgpt_hex_prompt_helper": "https://coloranalysistest.org/chatgpt-color-analysis",
+    "virtual_color_draping": "https://coloranalysistest.org/color-draping",
+    "color_analysis_quiz": "https://coloranalysistest.org/color-analysis-quiz"
+  },
+  "dimensions_schema": {
+    "centroid_order": [
+      "undertone (-100 cool to +100 warm)",
+      "value (0 deep to 100 light)",
+      "chroma (0 muted to 100 clear)",
+      "contrast (0 soft to 100 high)"
+    ]
+  },
+  "seasons": {
+    "bright-spring": {
+      "name": "Bright Spring",
+      "family": "Spring",
+      "sister_season": "bright-winter",
+      "centroid": {
+        "undertone": 28,
+        "value": 62,
+        "chroma": 78,
+        "contrast": 66
+      },
+      "tagline": "High clarity, warm-neutral undertone, and sparkling light-to-medium contrast.",
+      "metals": "Polished 18k yellow gold, champagne gold, and bright rose gold.",
+      "makeup": "Coral-red or warm poppy lip, sheer apricot blush, and warm bronze or emerald liner.",
+      "hair": "Warm golden chestnut, sunlit caramel, or rich glossy honey brown.",
+      "best_colors": [
+        {
+          "hex": "#FF6B4A",
+          "name": "Coral Poppy"
+        },
+        {
+          "hex": "#F5B700",
+          "name": "Sunlit Marigold"
+        },
+        {
+          "hex": "#00A878",
+          "name": "Clear Emerald"
+        },
+        {
+          "hex": "#0099B8",
+          "name": "Bright Turquoise"
+        },
+        {
+          "hex": "#FA8072",
+          "name": "Salmon Coral"
+        },
+        {
+          "hex": "#FF8C42",
+          "name": "Tangerine"
+        },
+        {
+          "hex": "#E84A5F",
+          "name": "Warm Watermelon"
+        },
+        {
+          "hex": "#48CAE4",
+          "name": "Clear Aqua"
+        },
+        {
+          "hex": "#80ED99",
+          "name": "Mint Leaf"
+        },
+        {
+          "hex": "#F4D35E",
+          "name": "Daffodil"
+        },
+        {
+          "hex": "#7B68EE",
+          "name": "Periwinkle"
+        },
+        {
+          "hex": "#D90429",
+          "name": "True Tomato Red"
+        },
+        {
+          "hex": "#FFF6E5",
+          "name": "Warm Ivory"
+        },
+        {
+          "hex": "#F3DFC1",
+          "name": "Light Camel"
+        },
+        {
+          "hex": "#6B4F3B",
+          "name": "Warm Espresso"
+        },
+        {
+          "hex": "#2B3A67",
+          "name": "Bright Navy"
+        },
+        {
+          "hex": "#FF9F80",
+          "name": "Peach Bloom"
+        },
+        {
+          "hex": "#52B788",
+          "name": "Jade Green"
+        },
+        {
+          "hex": "#F77F00",
+          "name": "Mandarin"
+        },
+        {
+          "hex": "#C77DFF",
+          "name": "Clear Orchid"
+        },
+        {
+          "hex": "#0077B6",
+          "name": "Cobalt Clear"
+        },
+        {
+          "hex": "#E0A96D",
+          "name": "Warm Honey"
+        },
+        {
+          "hex": "#3D5A80",
+          "name": "Denim Slate"
+        },
+        {
+          "hex": "#FFE5B4",
+          "name": "Apricot Cream"
+        }
+      ],
+      "avoid_colors": [
+        {
+          "hex": "#8D99AE",
+          "name": "Dusty Grey"
+        },
+        {
+          "hex": "#6B705C",
+          "name": "Muddy Olive"
+        },
+        {
+          "hex": "#B7B7A4",
+          "name": "Muted Sage"
+        },
+        {
+          "hex": "#7F5539",
+          "name": "Heavy Rust"
+        },
+        {
+          "hex": "#4A4E69",
+          "name": "Dusky Plum"
+        },
+        {
+          "hex": "#22223B",
+          "name": "Muted Charcoal"
+        },
+        {
+          "hex": "#D8E2DC",
+          "name": "Chalky Pastel"
+        },
+        {
+          "hex": "#9C6644",
+          "name": "Dull Tan"
+        }
+      ]
+    },
+    "warm-spring": {
+      "name": "Warm Spring",
+      "family": "Spring",
+      "sister_season": "warm-autumn",
+      "centroid": {
+        "undertone": 58,
+        "value": 62,
+        "chroma": 76,
+        "contrast": 40
+      },
+      "tagline": "Unmistakably warm golden undertone paired with fresh, glowing medium saturation.",
+      "metals": "Warm 18k gold, brushed brass, and sunlit copper-gold.",
+      "makeup": "Warm peach, coral-rose, terracotta-pink lips, golden-peach blush, and bronze-brown mascara.",
+      "hair": "Golden blonde, strawberry honey, butterscotch brown, or warm copper-gold gloss.",
+      "best_colors": [
+        {
+          "hex": "#FF7F50",
+          "name": "Warm Coral"
+        },
+        {
+          "hex": "#E8B923",
+          "name": "Golden Saffron"
+        },
+        {
+          "hex": "#52B788",
+          "name": "Fresh Spring Green"
+        },
+        {
+          "hex": "#3A86FF",
+          "name": "Clear Cornflower"
+        },
+        {
+          "hex": "#F4A261",
+          "name": "Apricot Glow"
+        },
+        {
+          "hex": "#E76F51",
+          "name": "Terracotta Peach"
+        },
+        {
+          "hex": "#2A9D8F",
+          "name": "Warm Teal"
+        },
+        {
+          "hex": "#F9C74F",
+          "name": "Buttercup"
+        },
+        {
+          "hex": "#90BE6D",
+          "name": "Leaf Green"
+        },
+        {
+          "hex": "#FB8500",
+          "name": "Tangerine Gold"
+        },
+        {
+          "hex": "#FF99C8",
+          "name": "Peach Pink"
+        },
+        {
+          "hex": "#00B4D8",
+          "name": "Lagoon Aqua"
+        },
+        {
+          "hex": "#FAF3DD",
+          "name": "Cream Ivory"
+        },
+        {
+          "hex": "#D4A373",
+          "name": "Warm Camel"
+        },
+        {
+          "hex": "#6F4E37",
+          "name": "Roasted Chestnut"
+        },
+        {
+          "hex": "#264653",
+          "name": "Peacock Navy"
+        },
+        {
+          "hex": "#F28482",
+          "name": "Melon Rose"
+        },
+        {
+          "hex": "#84A98C",
+          "name": "Bright Sage"
+        },
+        {
+          "hex": "#E07A5F",
+          "name": "Warm Flamingo"
+        },
+        {
+          "hex": "#B5838D",
+          "name": "Warm Mauve"
+        },
+        {
+          "hex": "#43AA8B",
+          "name": "Seafoam Jade"
+        },
+        {
+          "hex": "#DDA15E",
+          "name": "Amber Honey"
+        },
+        {
+          "hex": "#457B9D",
+          "name": "Warm Blue"
+        },
+        {
+          "hex": "#FFE8D6",
+          "name": "Linen Peach"
+        }
+      ],
+      "avoid_colors": [
+        {
+          "hex": "#000000",
+          "name": "Stark Black"
+        },
+        {
+          "hex": "#FFFFFF",
+          "name": "Optic White"
+        },
+        {
+          "hex": "#A5A58D",
+          "name": "Ash Khaki"
+        },
+        {
+          "hex": "#6D6875",
+          "name": "Cool Taupe"
+        },
+        {
+          "hex": "#3D405B",
+          "name": "Steel Navy"
+        },
+        {
+          "hex": "#CDB4DB",
+          "name": "Icy Lavender"
+        },
+        {
+          "hex": "#4A5759",
+          "name": "Slate Charcoal"
+        },
+        {
+          "hex": "#9D0208",
+          "name": "Blue-Red Maroon"
+        }
+      ]
+    },
+    "light-spring": {
+      "name": "Light Spring",
+      "family": "Spring",
+      "sister_season": "light-summer",
+      "centroid": {
+        "undertone": 32,
+        "value": 80,
+        "chroma": 62,
+        "contrast": 26
+      },
+      "tagline": "High lightness, delicate warm-neutral clarity, and low contrast without harsh darks.",
+      "metals": "Light champagne gold, rose gold, and delicate satin yellow gold.",
+      "makeup": "Sheer peach-pink gloss, soft apricot blush, and taupe-brown mascara.",
+      "hair": "Flaxen golden blonde, champagne honey, or soft light strawberry blonde.",
+      "best_colors": [
+        {
+          "hex": "#FFB5A7",
+          "name": "Peach Blossom"
+        },
+        {
+          "hex": "#FCD5CE",
+          "name": "Shell Pink"
+        },
+        {
+          "hex": "#FFE066",
+          "name": "Lemon Chiffon"
+        },
+        {
+          "hex": "#95D5B2",
+          "name": "Pistachio Mint"
+        },
+        {
+          "hex": "#72EFDD",
+          "name": "Light Aqua"
+        },
+        {
+          "hex": "#A2D2FF",
+          "name": "Sky Periwinkle"
+        },
+        {
+          "hex": "#FF9E7D",
+          "name": "Sorbet Coral"
+        },
+        {
+          "hex": "#F9DCC4",
+          "name": "Warm Bisque"
+        },
+        {
+          "hex": "#CDB4DB",
+          "name": "Soft Lilac"
+        },
+        {
+          "hex": "#B5E48C",
+          "name": "Spring Bud"
+        },
+        {
+          "hex": "#FFCAD4",
+          "name": "Blossom Rose"
+        },
+        {
+          "hex": "#74C69D",
+          "name": "Sea Glass"
+        },
+        {
+          "hex": "#FFFDF7",
+          "name": "Soft Cream"
+        },
+        {
+          "hex": "#E6CCB2",
+          "name": "Oatmeal Sand"
+        },
+        {
+          "hex": "#B08968",
+          "name": "Light Cocoa"
+        },
+        {
+          "hex": "#4EA8DE",
+          "name": "Clear Sky Blue"
+        },
+        {
+          "hex": "#F4ACB7",
+          "name": "Warm Petal"
+        },
+        {
+          "hex": "#E9C46A",
+          "name": "Honey Butter"
+        },
+        {
+          "hex": "#8ECAE6",
+          "name": "Powder Aqua"
+        },
+        {
+          "hex": "#D8E2DC",
+          "name": "Warm Dove"
+        },
+        {
+          "hex": "#F7B267",
+          "name": "Cantaloupe"
+        },
+        {
+          "hex": "#A7C957",
+          "name": "Pear Green"
+        },
+        {
+          "hex": "#5E60CE",
+          "name": "Light Iris"
+        },
+        {
+          "hex": "#FFE5D9",
+          "name": "Ivory Blush"
+        }
+      ],
+      "avoid_colors": [
+        {
+          "hex": "#0B090A",
+          "name": "Jet Black"
+        },
+        {
+          "hex": "#370617",
+          "name": "Deep Burgundy"
+        },
+        {
+          "hex": "#582F0E",
+          "name": "Heavy Umber"
+        },
+        {
+          "hex": "#1D3557",
+          "name": "Dark Navy"
+        },
+        {
+          "hex": "#343A40",
+          "name": "Heavy Charcoal"
+        },
+        {
+          "hex": "#6A040F",
+          "name": "Dark Oxblood"
+        },
+        {
+          "hex": "#333D29",
+          "name": "Dark Moss"
+        },
+        {
+          "hex": "#4A4E69",
+          "name": "Shadow Slate"
+        }
+      ]
+    },
+    "light-summer": {
+      "name": "Light Summer",
+      "family": "Summer",
+      "sister_season": "light-spring",
+      "centroid": {
+        "undertone": -38,
+        "value": 76,
+        "chroma": 32,
+        "contrast": 30
+      },
+      "tagline": "High lightness with cool, airy pastel clarity and gentle low-to-medium contrast.",
+      "metals": "Brushed silver, platinum, and cool white gold.",
+      "makeup": "Cool rosebud pink, soft berry-sheer gloss, dusty rose blush, and slate-brown liner.",
+      "hair": "Cool ash blonde, Nordic champagne, or soft pearl-beige brown.",
+      "best_colors": [
+        {
+          "hex": "#A8DADC",
+          "name": "Powder Blue"
+        },
+        {
+          "hex": "#F2B5D4",
+          "name": "Cool Rose Pink"
+        },
+        {
+          "hex": "#CDB4DB",
+          "name": "Soft Lavender"
+        },
+        {
+          "hex": "#BDE0FE",
+          "name": "Sky Mist"
+        },
+        {
+          "hex": "#B8E0D2",
+          "name": "Cool Seafoam"
+        },
+        {
+          "hex": "#E5989B",
+          "name": "Dusty Coral-Rose"
+        },
+        {
+          "hex": "#90E0EF",
+          "name": "Glacier Aqua"
+        },
+        {
+          "hex": "#D8BBFF",
+          "name": "Wisteria"
+        },
+        {
+          "hex": "#89C2D9",
+          "name": "Cerulean Mist"
+        },
+        {
+          "hex": "#FFC8DD",
+          "name": "Ballet Pink"
+        },
+        {
+          "hex": "#C7CEEA",
+          "name": "Periwinkle Haze"
+        },
+        {
+          "hex": "#76C893",
+          "name": "Cool Mint"
+        },
+        {
+          "hex": "#F8F9FA",
+          "name": "Soft Alabaster"
+        },
+        {
+          "hex": "#D3D3D3",
+          "name": "Dove Grey"
+        },
+        {
+          "hex": "#778DA9",
+          "name": "Slate Blue"
+        },
+        {
+          "hex": "#415A77",
+          "name": "Dusty Navy"
+        },
+        {
+          "hex": "#E2ECE9",
+          "name": "Icy Sage"
+        },
+        {
+          "hex": "#F4ACB7",
+          "name": "Cool Blush"
+        },
+        {
+          "hex": "#B5838D",
+          "name": "Soft Mauve"
+        },
+        {
+          "hex": "#A2D2FF",
+          "name": "Cornflower Light"
+        },
+        {
+          "hex": "#E0B1CB",
+          "name": "Orchid Whisper"
+        },
+        {
+          "hex": "#6D9DC5",
+          "name": "Chambray Blue"
+        },
+        {
+          "hex": "#C9ADA7",
+          "name": "Rose Taupe"
+        },
+        {
+          "hex": "#E9ECEF",
+          "name": "Pearl Mist"
+        }
+      ],
+      "avoid_colors": [
+        {
+          "hex": "#FF7F00",
+          "name": "Neon Orange"
+        },
+        {
+          "hex": "#8B4513",
+          "name": "Warm Saddle"
+        },
+        {
+          "hex": "#B5651D",
+          "name": "Amber Gold"
+        },
+        {
+          "hex": "#000000",
+          "name": "Harsh Black"
+        },
+        {
+          "hex": "#9A031E",
+          "name": "Warm Brick"
+        },
+        {
+          "hex": "#CA6702",
+          "name": "Burnt Mustard"
+        },
+        {
+          "hex": "#582F0E",
+          "name": "Dark Espresso"
+        },
+        {
+          "hex": "#D4A373",
+          "name": "Warm Camel"
+        }
+      ]
+    },
+    "cool-summer": {
+      "name": "Cool Summer",
+      "family": "Summer",
+      "sister_season": "cool-winter",
+      "centroid": {
+        "undertone": -62,
+        "value": 60,
+        "chroma": 34,
+        "contrast": 48
+      },
+      "tagline": "Decisively cool blue-undertone elegance balanced with soft, misty medium depth.",
+      "metals": "Brushed silver, pewter, and cool platinum.",
+      "makeup": "Cool berry-rose lip, plum-pink blush, and cool charcoal or soft navy liner.",
+      "hair": "Cool ash brown, mousy slate-brown, or cool silver-blonde highlights.",
+      "best_colors": [
+        {
+          "hex": "#457B9D",
+          "name": "Ocean Slate"
+        },
+        {
+          "hex": "#B56576",
+          "name": "Dusty Berry"
+        },
+        {
+          "hex": "#6D597A",
+          "name": "Soft Plum"
+        },
+        {
+          "hex": "#52796F",
+          "name": "Cool Spruce"
+        },
+        {
+          "hex": "#8E9AAF",
+          "name": "Blue Mist"
+        },
+        {
+          "hex": "#D49A9A",
+          "name": "Rosewood"
+        },
+        {
+          "hex": "#3D5A80",
+          "name": "Cadet Navy"
+        },
+        {
+          "hex": "#778DA9",
+          "name": "Steel Blue"
+        },
+        {
+          "hex": "#A5A5D6",
+          "name": "Cool Periwinkle"
+        },
+        {
+          "hex": "#6B9080",
+          "name": "Blue-Sage"
+        },
+        {
+          "hex": "#C97B84",
+          "name": "Mauve Berry"
+        },
+        {
+          "hex": "#4EA8DE",
+          "name": "Cool Sky"
+        },
+        {
+          "hex": "#F1F5F9",
+          "name": "Cool White"
+        },
+        {
+          "hex": "#B8B8C7",
+          "name": "Cool Pewter"
+        },
+        {
+          "hex": "#4A4E69",
+          "name": "Charcoal Indigo"
+        },
+        {
+          "hex": "#1D3557",
+          "name": "Classic Navy"
+        },
+        {
+          "hex": "#9A8C98",
+          "name": "Heather Taupe"
+        },
+        {
+          "hex": "#E29578",
+          "name": "Muted Rose-Coral"
+        },
+        {
+          "hex": "#5C7AEA",
+          "name": "Denim Cobalt"
+        },
+        {
+          "hex": "#84A59D",
+          "name": "Eucalyptus"
+        },
+        {
+          "hex": "#B5838D",
+          "name": "Orchid Mauve"
+        },
+        {
+          "hex": "#4895EF",
+          "name": "Soft Sapphire"
+        },
+        {
+          "hex": "#748CAB",
+          "name": "Storm Blue"
+        },
+        {
+          "hex": "#E5E5E5",
+          "name": "Silver Chalk"
+        }
+      ],
+      "avoid_colors": [
+        {
+          "hex": "#FF8C00",
+          "name": "Warm Tangerine"
+        },
+        {
+          "hex": "#D97706",
+          "name": "Mustard Gold"
+        },
+        {
+          "hex": "#92400E",
+          "name": "Warm Ochre"
+        },
+        {
+          "hex": "#A16207",
+          "name": "Olive Gold"
+        },
+        {
+          "hex": "#F5E6CA",
+          "name": "Yellow Cream"
+        },
+        {
+          "hex": "#C2410C",
+          "name": "Burnt Rust"
+        },
+        {
+          "hex": "#65A30D",
+          "name": "Chartreuse"
+        },
+        {
+          "hex": "#78350F",
+          "name": "Copper Brown"
+        }
+      ]
+    },
+    "soft-summer": {
+      "name": "Soft Summer",
+      "family": "Summer",
+      "sister_season": "soft-autumn",
+      "centroid": {
+        "undertone": -30,
+        "value": 58,
+        "chroma": 22,
+        "contrast": 38
+      },
+      "tagline": "Soft, muted, velvety coolness with low contrast and zero harsh saturation.",
+      "metals": "Brushed pewter, antiqued silver, and soft muted rose-silver.",
+      "makeup": "Muted mauve-rose lip, smoky taupe shadow, and soft dusty plum blush.",
+      "hair": "Cool-neutral mushroom brown, soft ash brown, or smoked champagne.",
+      "best_colors": [
+        {
+          "hex": "#84A59D",
+          "name": "Muted Sage"
+        },
+        {
+          "hex": "#9A8C98",
+          "name": "Smoked Mauve"
+        },
+        {
+          "hex": "#6D8299",
+          "name": "Dusty Slate"
+        },
+        {
+          "hex": "#B5838D",
+          "name": "Dusty Rose"
+        },
+        {
+          "hex": "#7E8D85",
+          "name": "Lichen Green"
+        },
+        {
+          "hex": "#A594B8",
+          "name": "Heather Mist"
+        },
+        {
+          "hex": "#5C6B73",
+          "name": "Cool Charcoal Blue"
+        },
+        {
+          "hex": "#C9ADA7",
+          "name": "Soft Cocoa Rose"
+        },
+        {
+          "hex": "#6B705C",
+          "name": "Cool Olive"
+        },
+        {
+          "hex": "#7F95D1",
+          "name": "Muted Periwinkle"
+        },
+        {
+          "hex": "#9E7B9B",
+          "name": "Muted Plum"
+        },
+        {
+          "hex": "#8CA0A8",
+          "name": "Sea Mist"
+        },
+        {
+          "hex": "#EFEFEF",
+          "name": "Soft Oyster"
+        },
+        {
+          "hex": "#C2C5CC",
+          "name": "Stone Grey"
+        },
+        {
+          "hex": "#5A5D68",
+          "name": "Soft Graphite"
+        },
+        {
+          "hex": "#3B4D63",
+          "name": "Faded Navy"
+        },
+        {
+          "hex": "#B8A9C9",
+          "name": "Wisteria Grey"
+        },
+        {
+          "hex": "#D4A5A5",
+          "name": "Antique Rose"
+        },
+        {
+          "hex": "#6F8695",
+          "name": "Harbor Blue"
+        },
+        {
+          "hex": "#95A78D",
+          "name": "Dusty Eucalyptus"
+        },
+        {
+          "hex": "#A88F9D",
+          "name": "Mauve Taupe"
+        },
+        {
+          "hex": "#5C7A89",
+          "name": "Petrol Soft"
+        },
+        {
+          "hex": "#BDB2B8",
+          "name": "Gossamer Grey"
+        },
+        {
+          "hex": "#DDE5E7",
+          "name": "Glacier Pearl"
+        }
+      ],
+      "avoid_colors": [
+        {
+          "hex": "#FF0055",
+          "name": "Electric Magenta"
+        },
+        {
+          "hex": "#00FF88",
+          "name": "Neon Mint"
+        },
+        {
+          "hex": "#FF6B00",
+          "name": "Bright Orange"
+        },
+        {
+          "hex": "#000000",
+          "name": "Stark Black"
+        },
+        {
+          "hex": "#FFFFFF",
+          "name": "Optic White"
+        },
+        {
+          "hex": "#D97706",
+          "name": "Gold Amber"
+        },
+        {
+          "hex": "#C81D25",
+          "name": "Bright Scarlet"
+        },
+        {
+          "hex": "#EAB308",
+          "name": "Neon Yellow"
+        }
+      ]
+    },
+    "soft-autumn": {
+      "name": "Soft Autumn",
+      "family": "Autumn",
+      "sister_season": "soft-summer",
+      "centroid": {
+        "undertone": 28,
+        "value": 48,
+        "chroma": 44,
+        "contrast": 48
+      },
+      "tagline": "Muted, earthy neutral-warmth with gentle contrast and velvety low-to-medium depth.",
+      "metals": "Brushed antique gold, soft bronze, and matte champagne.",
+      "makeup": "Spiced rose-nude, warm terracotta-rose lip, warm peach-bronze blush, and soft brown liner.",
+      "hair": "Soft chestnut, golden mushroom brown, warm caramel-beige, or muted bronde.",
+      "best_colors": [
+        {
+          "hex": "#C89B7B",
+          "name": "Warm Camel"
+        },
+        {
+          "hex": "#7D9B76",
+          "name": "Moss Sage"
+        },
+        {
+          "hex": "#B5654D",
+          "name": "Spiced Terracotta"
+        },
+        {
+          "hex": "#5E7A82",
+          "name": "Muted Petrol"
+        },
+        {
+          "hex": "#D4A373",
+          "name": "Toasted Almond"
+        },
+        {
+          "hex": "#9B6B5C",
+          "name": "Rosewood Earth"
+        },
+        {
+          "hex": "#6B705C",
+          "name": "Olive Lichen"
+        },
+        {
+          "hex": "#A98467",
+          "name": "Warm Taupe"
+        },
+        {
+          "hex": "#C97B63",
+          "name": "Soft Clay"
+        },
+        {
+          "hex": "#52796F",
+          "name": "Eucalyptus Deep"
+        },
+        {
+          "hex": "#DDB892",
+          "name": "Oatmeal Cream"
+        },
+        {
+          "hex": "#8A5A44",
+          "name": "Cinnamon Cocoa"
+        },
+        {
+          "hex": "#F4EFE6",
+          "name": "Warm Parchment"
+        },
+        {
+          "hex": "#B09E8C",
+          "name": "Mushroom Stone"
+        },
+        {
+          "hex": "#5C4D42",
+          "name": "Umber Espresso"
+        },
+        {
+          "hex": "#3D5A58",
+          "name": "Muted Pine"
+        },
+        {
+          "hex": "#D9AE94",
+          "name": "Apricot Suede"
+        },
+        {
+          "hex": "#7F8C69",
+          "name": "Sage Leaf"
+        },
+        {
+          "hex": "#B5836B",
+          "name": "Nutmeg Rose"
+        },
+        {
+          "hex": "#8C7A6B",
+          "name": "Warm Driftwood"
+        },
+        {
+          "hex": "#4F6D7A",
+          "name": "Teal Slate"
+        },
+        {
+          "hex": "#E0B084",
+          "name": "Soft Amber"
+        },
+        {
+          "hex": "#99582A",
+          "name": "Toasted Chestnut"
+        },
+        {
+          "hex": "#EAE2D6",
+          "name": "Linen Ivory"
+        }
+      ],
+      "avoid_colors": [
+        {
+          "hex": "#000000",
+          "name": "Harsh Black"
+        },
+        {
+          "hex": "#FFFFFF",
+          "name": "Stark Optic White"
+        },
+        {
+          "hex": "#FF007F",
+          "name": "Hot Fuchsia"
+        },
+        {
+          "hex": "#00B4D8",
+          "name": "Electric Cyan"
+        },
+        {
+          "hex": "#3A0CA3",
+          "name": "Neon Cobalt"
+        },
+        {
+          "hex": "#D90429",
+          "name": "Primary Cherry"
+        },
+        {
+          "hex": "#E0AAFF",
+          "name": "Icy Lilac"
+        },
+        {
+          "hex": "#70E000",
+          "name": "Acid Lime"
+        }
+      ]
+    },
+    "warm-autumn": {
+      "name": "Warm Autumn",
+      "family": "Autumn",
+      "sister_season": "warm-spring",
+      "centroid": {
+        "undertone": 68,
+        "value": 44,
+        "chroma": 56,
+        "contrast": 52
+      },
+      "tagline": "Rich golden-earth warmth with medium-deep richness and lush spicy saturation.",
+      "metals": "Hammered yellow gold, antique brass, warm copper, and burnished bronze.",
+      "makeup": "Cinnamon-brick, warm terracotta or burnt coral lip, bronze blush, and olive or chocolate liner.",
+      "hair": "Rich auburn, copper chestnut, golden bronze brown, or honey-red highlights.",
+      "best_colors": [
+        {
+          "hex": "#B85D3B",
+          "name": "Burnt Terracotta"
+        },
+        {
+          "hex": "#C98A2B",
+          "name": "Harvest Gold"
+        },
+        {
+          "hex": "#4D6A3B",
+          "name": "Forest Moss"
+        },
+        {
+          "hex": "#1F6E78",
+          "name": "Deep Peacock"
+        },
+        {
+          "hex": "#D97736",
+          "name": "Spiced Pumpkin"
+        },
+        {
+          "hex": "#8D4931",
+          "name": "Warm Sienna"
+        },
+        {
+          "hex": "#606C38",
+          "name": "Olive Branch"
+        },
+        {
+          "hex": "#BC6C25",
+          "name": "Rust Amber"
+        },
+        {
+          "hex": "#DDA15E",
+          "name": "Golden Ochre"
+        },
+        {
+          "hex": "#9E2A2B",
+          "name": "Warm Brick Red"
+        },
+        {
+          "hex": "#2A6F68",
+          "name": "Warm Teal"
+        },
+        {
+          "hex": "#A47148",
+          "name": "Toasted Camel"
+        },
+        {
+          "hex": "#FAF0CA",
+          "name": "Warm Cream"
+        },
+        {
+          "hex": "#C2A378",
+          "name": "Khaki Gold"
+        },
+        {
+          "hex": "#582F0E",
+          "name": "Rich Chocolate"
+        },
+        {
+          "hex": "#283618",
+          "name": "Deep Olive"
+        },
+        {
+          "hex": "#E07A38",
+          "name": "Persimmon"
+        },
+        {
+          "hex": "#7F9150",
+          "name": "Avocado Green"
+        },
+        {
+          "hex": "#A44A3F",
+          "name": "Cayenne Clay"
+        },
+        {
+          "hex": "#997B66",
+          "name": "Warm Walnut"
+        },
+        {
+          "hex": "#31572C",
+          "name": "Moss Pine"
+        },
+        {
+          "hex": "#CA6702",
+          "name": "Marigold Spice"
+        },
+        {
+          "hex": "#7B3F20",
+          "name": "Mahogany"
+        },
+        {
+          "hex": "#E9D8A6",
+          "name": "Flax Gold"
+        }
+      ],
+      "avoid_colors": [
+        {
+          "hex": "#000000",
+          "name": "Jet Black"
+        },
+        {
+          "hex": "#FFFFFF",
+          "name": "Pure Optic White"
+        },
+        {
+          "hex": "#FF69B4",
+          "name": "Cool Bubblegum"
+        },
+        {
+          "hex": "#90E0EF",
+          "name": "Icy Cyan"
+        },
+        {
+          "hex": "#9D4EDD",
+          "name": "Cool Violet"
+        },
+        {
+          "hex": "#4CC9F0",
+          "name": "Neon Sky"
+        },
+        {
+          "hex": "#C0C0C0",
+          "name": "Frost Silver"
+        },
+        {
+          "hex": "#6C757D",
+          "name": "Cool Slate Grey"
+        }
+      ]
+    },
+    "deep-autumn": {
+      "name": "Deep Autumn",
+      "family": "Autumn",
+      "sister_season": "deep-winter",
+      "centroid": {
+        "undertone": 36,
+        "value": 26,
+        "chroma": 50,
+        "contrast": 64
+      },
+      "tagline": "High depth, warm-neutral undertone, and rich dramatic contrast grounded in earthy intensity.",
+      "metals": "Antique gold, dark bronze, burnished brass, and warm pewter.",
+      "makeup": "Deep brick red, espresso plum, warm crimson lip, bronzed rose blush, and dark espresso liner.",
+      "hair": "Dark espresso brown, deep roasted chestnut, or dark chocolate with subtle mahogany warmth.",
+      "best_colors": [
+        {
+          "hex": "#7F1D1D",
+          "name": "Oxblood Crimson"
+        },
+        {
+          "hex": "#244B3C",
+          "name": "Deep Pine"
+        },
+        {
+          "hex": "#9A4D2A",
+          "name": "Burnt Rust"
+        },
+        {
+          "hex": "#0F5257",
+          "name": "Deep Petrol Teal"
+        },
+        {
+          "hex": "#B45309",
+          "name": "Burnished Amber"
+        },
+        {
+          "hex": "#5C1A1B",
+          "name": "Dark Burgundy"
+        },
+        {
+          "hex": "#365314",
+          "name": "Deep Olive"
+        },
+        {
+          "hex": "#6D28D9",
+          "name": "Warm Eggplant"
+        },
+        {
+          "hex": "#92400E",
+          "name": "Cognac Leather"
+        },
+        {
+          "hex": "#A16207",
+          "name": "Antique Mustard"
+        },
+        {
+          "hex": "#1E3A5F",
+          "name": "Warm Midnight"
+        },
+        {
+          "hex": "#7C2D12",
+          "name": "Mahogany Red"
+        },
+        {
+          "hex": "#F5EFE6",
+          "name": "Warm Cream"
+        },
+        {
+          "hex": "#A89078",
+          "name": "Dark Taupe"
+        },
+        {
+          "hex": "#3B2314",
+          "name": "Dark Espresso"
+        },
+        {
+          "hex": "#1C1917",
+          "name": "Warm Charcoal"
+        },
+        {
+          "hex": "#881337",
+          "name": "Mulberry Wine"
+        },
+        {
+          "hex": "#3F6212",
+          "name": "Moss Dark"
+        },
+        {
+          "hex": "#B86B43",
+          "name": "Cinnamon Rust"
+        },
+        {
+          "hex": "#523A28",
+          "name": "Roasted Cocoa"
+        },
+        {
+          "hex": "#134E4A",
+          "name": "Forest Teal"
+        },
+        {
+          "hex": "#C27834",
+          "name": "Spice Gold"
+        },
+        {
+          "hex": "#4C1D42",
+          "name": "Aubergine"
+        },
+        {
+          "hex": "#D6C7B2",
+          "name": "Warm Stone"
+        }
+      ],
+      "avoid_colors": [
+        {
+          "hex": "#FFE5EC",
+          "name": "Frost Pastel Pink"
+        },
+        {
+          "hex": "#E0FBFC",
+          "name": "Icy Mint"
+        },
+        {
+          "hex": "#C8B6FF",
+          "name": "Powder Lilac"
+        },
+        {
+          "hex": "#F8F9FA",
+          "name": "Stark Chalk White"
+        },
+        {
+          "hex": "#B5E2FA",
+          "name": "Baby Sky"
+        },
+        {
+          "hex": "#CED4DA",
+          "name": "Washed Grey"
+        },
+        {
+          "hex": "#FDE4CF",
+          "name": "Pale Peach"
+        },
+        {
+          "hex": "#D8E2DC",
+          "name": "Pale Fog"
+        }
+      ]
+    },
+    "deep-winter": {
+      "name": "Deep Winter",
+      "family": "Winter",
+      "sister_season": "deep-autumn",
+      "centroid": {
+        "undertone": -38,
+        "value": 24,
+        "chroma": 50,
+        "contrast": 72
+      },
+      "tagline": "Deep dark intensity, cool-neutral undertone, and commanding high-contrast drama.",
+      "metals": "Polished silver, platinum, dark gunmetal, and white gold.",
+      "makeup": "Deep berry wine, true blue-crimson or black-cherry lip, cool plum blush, and jet black liner.",
+      "hair": "Jet black, cool espresso-black, or darkest cool brown.",
+      "best_colors": [
+        {
+          "hex": "#880E4F",
+          "name": "Black Cherry"
+        },
+        {
+          "hex": "#0F4C5C",
+          "name": "Deep Teal"
+        },
+        {
+          "hex": "#1B4332",
+          "name": "Midnight Emerald"
+        },
+        {
+          "hex": "#3C096C",
+          "name": "Royal Aubergine"
+        },
+        {
+          "hex": "#9B1B30",
+          "name": "True Crimson"
+        },
+        {
+          "hex": "#1D3557",
+          "name": "Midnight Navy"
+        },
+        {
+          "hex": "#006D77",
+          "name": "Pine Jewel"
+        },
+        {
+          "hex": "#5A189A",
+          "name": "Deep Violet"
+        },
+        {
+          "hex": "#B5179E",
+          "name": "Jewel Magenta"
+        },
+        {
+          "hex": "#023E8A",
+          "name": "Deep Sapphire"
+        },
+        {
+          "hex": "#370617",
+          "name": "Oxblood Cool"
+        },
+        {
+          "hex": "#2B2D42",
+          "name": "Graphite Ink"
+        },
+        {
+          "hex": "#FFFFFF",
+          "name": "Crisp White"
+        },
+        {
+          "hex": "#D8DEE9",
+          "name": "Icy Pearl"
+        },
+        {
+          "hex": "#495057",
+          "name": "Deep Charcoal"
+        },
+        {
+          "hex": "#000000",
+          "name": "Jet Black"
+        },
+        {
+          "hex": "#7209B7",
+          "name": "Electric Plum"
+        },
+        {
+          "hex": "#0B525B",
+          "name": "Dark Spruce"
+        },
+        {
+          "hex": "#A4133C",
+          "name": "Ruby Wine"
+        },
+        {
+          "hex": "#14213D",
+          "name": "Dark Indigo"
+        },
+        {
+          "hex": "#E0FBFC",
+          "name": "Icy Glacier"
+        },
+        {
+          "hex": "#C77DFF",
+          "name": "Orchid Jewel"
+        },
+        {
+          "hex": "#0077B6",
+          "name": "Ocean Cobalt"
+        },
+        {
+          "hex": "#ADB5BD",
+          "name": "Cool Pewter"
+        }
+      ],
+      "avoid_colors": [
+        {
+          "hex": "#D97706",
+          "name": "Warm Mustard"
+        },
+        {
+          "hex": "#C2410C",
+          "name": "Burnt Orange"
+        },
+        {
+          "hex": "#D4A373",
+          "name": "Warm Camel"
+        },
+        {
+          "hex": "#E9C46A",
+          "name": "Muted Butter"
+        },
+        {
+          "hex": "#A3B18A",
+          "name": "Muted Sage"
+        },
+        {
+          "hex": "#B08968",
+          "name": "Warm Tan"
+        },
+        {
+          "hex": "#BC6C25",
+          "name": "Earthy Rust"
+        },
+        {
+          "hex": "#FFE5B4",
+          "name": "Warm Apricot"
+        }
+      ]
+    },
+    "cool-winter": {
+      "name": "Cool Winter",
+      "family": "Winter",
+      "sister_season": "cool-summer",
+      "centroid": {
+        "undertone": -44,
+        "value": 40,
+        "chroma": 62,
+        "contrast": 92
+      },
+      "tagline": "Uncompromisingly cool blue-undertone clarity with crisp, icy high contrast.",
+      "metals": "High-shine silver, sterling platinum, and bright white gold.",
+      "makeup": "Blue-red, fuchsia-berry, or cool plum lip, cool rose blush, and crisp black liner.",
+      "hair": "Blue-black, cool espresso, or natural silver-grey with clean sheen.",
+      "best_colors": [
+        {
+          "hex": "#0047AB",
+          "name": "Cobalt Royal"
+        },
+        {
+          "hex": "#D81159",
+          "name": "Cool Fuchsia"
+        },
+        {
+          "hex": "#046A38",
+          "name": "Cool Pine Emerald"
+        },
+        {
+          "hex": "#5E17EB",
+          "name": "True Violet"
+        },
+        {
+          "hex": "#C9184A",
+          "name": "Blue-Red Cherry"
+        },
+        {
+          "hex": "#0077B6",
+          "name": "Sapphire Blue"
+        },
+        {
+          "hex": "#7209B7",
+          "name": "Royal Plum"
+        },
+        {
+          "hex": "#008B8B",
+          "name": "Cool Jewel Teal"
+        },
+        {
+          "hex": "#FF006E",
+          "name": "Vivid Raspberry"
+        },
+        {
+          "hex": "#1D3557",
+          "name": "True Navy"
+        },
+        {
+          "hex": "#9D4EDD",
+          "name": "Cool Orchid"
+        },
+        {
+          "hex": "#00A896",
+          "name": "Crisp Mint-Teal"
+        },
+        {
+          "hex": "#FFFFFF",
+          "name": "Pure Optic White"
+        },
+        {
+          "hex": "#E2E8F0",
+          "name": "Icy Silver"
+        },
+        {
+          "hex": "#334155",
+          "name": "Cool Slate"
+        },
+        {
+          "hex": "#000000",
+          "name": "Stark Black"
+        },
+        {
+          "hex": "#E0AAFF",
+          "name": "Icy Lavender"
+        },
+        {
+          "hex": "#90E0EF",
+          "name": "Icy Aqua"
+        },
+        {
+          "hex": "#FFC8DD",
+          "name": "Icy Rose"
+        },
+        {
+          "hex": "#4361EE",
+          "name": "Iris Blue"
+        },
+        {
+          "hex": "#800F2F",
+          "name": "Cool Burgundy"
+        },
+        {
+          "hex": "#3A0CA3",
+          "name": "Deep Cobalt"
+        },
+        {
+          "hex": "#0096C7",
+          "name": "Glacier Blue"
+        },
+        {
+          "hex": "#CBD5E1",
+          "name": "Steel Ice"
+        }
+      ],
+      "avoid_colors": [
+        {
+          "hex": "#F4A261",
+          "name": "Warm Peach"
+        },
+        {
+          "hex": "#E9C46A",
+          "name": "Golden Mustard"
+        },
+        {
+          "hex": "#B5651D",
+          "name": "Warm Caramel"
+        },
+        {
+          "hex": "#9C6644",
+          "name": "Warm Chestnut"
+        },
+        {
+          "hex": "#8D4931",
+          "name": "Terracotta"
+        },
+        {
+          "hex": "#A3B18A",
+          "name": "Warm Sage"
+        },
+        {
+          "hex": "#DDA15E",
+          "name": "Amber Honey"
+        },
+        {
+          "hex": "#F5EBE0",
+          "name": "Yellow Cream"
+        }
+      ]
+    },
+    "bright-winter": {
+      "name": "Bright Winter",
+      "family": "Winter",
+      "sister_season": "bright-spring",
+      "centroid": {
+        "undertone": -34,
+        "value": 52,
+        "chroma": 88,
+        "contrast": 82
+      },
+      "tagline": "Electric cool-neutral clarity, jewel-toned saturation, and razor-sharp light-dark contrast.",
+      "metals": "Mirror-finish silver, platinum, and sleek white gold.",
+      "makeup": "Vivid ruby red, bright berry-pink lip, cool crisp pink blush, and stark black liner.",
+      "hair": "Glossy raven black, cool dark brown, or icy high-contrast platinum.",
+      "best_colors": [
+        {
+          "hex": "#E63946",
+          "name": "Ruby Red"
+        },
+        {
+          "hex": "#00B4D8",
+          "name": "Electric Cyan"
+        },
+        {
+          "hex": "#FF007F",
+          "name": "Vivid Magenta"
+        },
+        {
+          "hex": "#3A0CA3",
+          "name": "Electric Indigo"
+        },
+        {
+          "hex": "#06D6A0",
+          "name": "Bright Mint Emerald"
+        },
+        {
+          "hex": "#4361EE",
+          "name": "Vivid Royal"
+        },
+        {
+          "hex": "#7209B7",
+          "name": "Jewel Violet"
+        },
+        {
+          "hex": "#0096C7",
+          "name": "Vivid Turquoise"
+        },
+        {
+          "hex": "#FF4D6D",
+          "name": "Hot Raspberry"
+        },
+        {
+          "hex": "#118AB2",
+          "name": "Clear Teal"
+        },
+        {
+          "hex": "#F72585",
+          "name": "Neon Fuchsia"
+        },
+        {
+          "hex": "#2EC4B6",
+          "name": "Bright Sea-Emerald"
+        },
+        {
+          "hex": "#FFFFFF",
+          "name": "Optic White"
+        },
+        {
+          "hex": "#EDF2F4",
+          "name": "Icy Snow"
+        },
+        {
+          "hex": "#2B2D42",
+          "name": "Cool Ink"
+        },
+        {
+          "hex": "#000000",
+          "name": "Jet Black"
+        },
+        {
+          "hex": "#90E0EF",
+          "name": "Ice Blue"
+        },
+        {
+          "hex": "#FDE2E4",
+          "name": "Ice Pink"
+        },
+        {
+          "hex": "#C77DFF",
+          "name": "Electric Lilac"
+        },
+        {
+          "hex": "#4895EF",
+          "name": "Clear Cobalt"
+        },
+        {
+          "hex": "#D90429",
+          "name": "True Cherry"
+        },
+        {
+          "hex": "#0077B6",
+          "name": "Sapphire Clear"
+        },
+        {
+          "hex": "#80ED99",
+          "name": "Icy Lime"
+        },
+        {
+          "hex": "#CBD5E1",
+          "name": "Frost Pewter"
+        }
+      ],
+      "avoid_colors": [
+        {
+          "hex": "#B08968",
+          "name": "Muted Tan"
+        },
+        {
+          "hex": "#A98467",
+          "name": "Warm Taupe"
+        },
+        {
+          "hex": "#9C6644",
+          "name": "Dull Brown"
+        },
+        {
+          "hex": "#6B705C",
+          "name": "Muddy Olive"
+        },
+        {
+          "hex": "#DDB892",
+          "name": "Oatmeal Beige"
+        },
+        {
+          "hex": "#BC6C25",
+          "name": "Muted Ochre"
+        },
+        {
+          "hex": "#8D99AE",
+          "name": "Dull Grey"
+        },
+        {
+          "hex": "#B5838D",
+          "name": "Dusty Mauve"
+        }
+      ]
+    }
+  }
+}
